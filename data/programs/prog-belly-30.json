@@ -1,0 +1,2535 @@
+{
+  "program": {
+    "id": "prog-belly-30",
+    "nameKo": "뱃살 빼기 30일",
+    "goal": "뱃살빼기",
+    "totalDays": 30,
+    "difficulty": "초급",
+    "description": "유산소와 복부·전신 근력 운동을 섞어 30일 동안 꾸준히 하면 복부 지방 감소와 코어 강화를 목표로 하는 프로그램입니다. 주 5~6일 운동, 1일 가벼운 회복 또는 휴식으로 구성됩니다.",
+    "difficultyLevels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ]
+  },
+  "days": [
+    {
+      "programId": "prog-belly-30",
+      "day": 1,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 2,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 3,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 4,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-wide",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 5,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 420
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 6,
+      "exercises": [
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 7,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 8,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 9,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 10,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 11,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-wide",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 12,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 13,
+      "exercises": [
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 14,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 15,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 840,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "18",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 16,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "18",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 17,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 840,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-goblet-squat",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "18",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 18,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-wide",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "18",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 19,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "18",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 20,
+      "exercises": [
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "18",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 21,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 22,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 900,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "20",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 23,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "20",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 24,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 900,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-goblet-squat",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "20",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 25,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-wide",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "20",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 26,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 840,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "20",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 27,
+      "exercises": [
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "20",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 28,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 29,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "20",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    },
+    {
+      "programId": "prog-belly-30",
+      "day": 30,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-crunch",
+          "sets": 4,
+          "reps": "20",
+          "durationSec": 0,
+          "restSec": 45
+        }
+      ]
+    }
+  ],
+  "daysByDifficulty": {
+    "intermediate": [
+      {
+        "programId": "prog-belly-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-wide",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 504,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-wide",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 1008,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "20",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "20",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 1008,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "20",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-wide",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "20",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "20",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "20",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-wide",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 1008,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 40
+          }
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "programId": "prog-belly-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-wide",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 630,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-wide",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1260,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1260,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-wide",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "22",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1350,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "24",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "24",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1350,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "24",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-wide",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "24",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1260,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "24",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "24",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "24",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      },
+      {
+        "programId": "prog-belly-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-crunch",
+            "sets": 6,
+            "reps": "24",
+            "durationSec": 0,
+            "restSec": 36
+          }
+        ]
+      }
+    ]
+  }
+}

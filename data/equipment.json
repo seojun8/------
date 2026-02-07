@@ -1,0 +1,1420 @@
+[
+  {
+    "id": "eq-treadmill",
+    "nameKo": "런닝머신",
+    "nameEn": "Treadmill",
+    "category": "유산소",
+    "description": "벨트 위에서 걷기·달리기를 하는 유산소 기구입니다. 속도와 경사도를 조절해 심폐능력, 다리 근지구력, 칼로리 소모를 높일 수 있습니다.",
+    "howToUse": "1) 기구 전원을 켜고 비상 정지 클립을 옷에 부착한다. 2) START로 천천히 벨트가 움직이기 시작하면 올라선다. 3) 속도(km/h)와 경사(%)를 목표에 맞게 조절한다. 4) 끝날 때는 속도를 서서히 낮춘 뒤 벨트가 완전히 멈추면 내린다.",
+    "targetMuscles": [
+      "quadriceps",
+      "hamstrings",
+      "glutes",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop",
+    "alternatives": ["eq-bike", "eq-elliptical"]
+  },
+  {
+    "id": "eq-leg-press",
+    "nameKo": "레그프레스",
+    "nameEn": "Leg Press",
+    "category": "근력-하체",
+    "description": "앉은 자세에서 발판을 밀어 하체 근력을 키우는 기구입니다. 스쿼트보다 허리 부담이 적어 초보자도 비교적 안전하게 다리 근력을 기를 수 있습니다.",
+    "howToUse": "1) 시트에 등을 붙이고 발을 어깨 너비로 발판 중앙에 놓는다. 2) 무게를 잡고 핸들을 풀어 발판이 내려오게 한다. 3) 무릎이 90도 근처까지 굽혔다가 발로 밀어 다리를 펴되 무릎을 완전히 꺾지 않는다. 4) 천천히 다시 굽히며 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "hamstrings",
+      "glutes",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop",
+    "alternatives": ["eq-45-leg-press", "eq-dumbbell"]
+  },
+  {
+    "id": "eq-leg-curl",
+    "nameKo": "레그컬",
+    "nameEn": "Leg Curl",
+    "category": "근력-하체",
+    "description": "엎드리거나 앉은 자세에서 무릎을 굽혀 햄스트링(뒷다리)을 집중적으로 강화하는 기구입니다. 레그익스텐션과 함께 하체 균형을 맞추는 데 쓰입니다.",
+    "howToUse": "1) 엎드린 레그컬: 몸을 기구에 눕히고 롤러를 종아리 뒤에 맞춘다. 2) 허리는 살짝만 굽히고, 무릎을 굽혀 롤러를 엉덩이 쪽으로 당긴다. 3) 최상단에서 1초 정도 수축했다가 천천히 내린다. 4) 앉은 레그컬은 의자에 앉아 같은 방식으로 무릎을 굽힌다.",
+    "targetMuscles": [
+      "hamstrings",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop",
+    "alternatives": ["eq-dumbbell", "eq-stiff-leg-dead"]
+  },
+  {
+    "id": "eq-lat-pulldown",
+    "nameKo": "랫풀다운",
+    "nameEn": "Lat Pulldown",
+    "category": "근력-상체",
+    "description": "위에 고정된 바를 당겨서 등(광배근)과 상체를 강화하는 케이블 기구입니다. 턱당기기·넓은 그립 등 그립과 너비로 자극 부위를 바꿀 수 있습니다.",
+    "howToUse": "1) 허벅지가 패드에 고정되도록 앉고, 바를 넓게 또는 좁게 잡는다. 2) 가슴을 펴고 어깨를 뒤로 내린 상태에서, 바를 턱·가슴 위쪽으로 당긴다. 3) 등 근육으로 당긴다는 느낌으로, 팔만 쓰지 않도록 한다. 4) 천천히 올렸다가 다시 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps",
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop",
+    "alternatives": ["eq-pull-up-bar", "eq-dumbbell"]
+  },
+  {
+    "id": "eq-chest-press",
+    "nameKo": "체스트프레스",
+    "nameEn": "Chest Press Machine",
+    "category": "근력-상체",
+    "description": "앉은 자세에서 앞으로 밀어 가슴(대흉근)과 어깨·삼두를 강화하는 머신입니다. 벤치프레스와 비슷한 동작이지만 궤적이 고정되어 초보자도 안정적으로 할 수 있습니다.",
+    "howToUse": "1) 시트 높이를 조절해 핸들이 가슴 중앙 높이가 되게 한다. 2) 등을 밀착시키고 핸들을 잡는다. 3) 가슴으로 밀어 팔을 펴되, 팔꿈치를 완전히 꺾지 않는다. 4) 천천히 당겨 왔다가 다시 밀어 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "triceps",
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop",
+    "alternatives": ["eq-dumbbell", "eq-barbell"]
+  },
+  {
+    "id": "eq-smith-machine",
+    "nameKo": "스미스머신",
+    "nameEn": "Smith Machine",
+    "category": "근력-상체",
+    "description": "바가 기둥 레일을 따라 위아래로만 움직이는 기구입니다. 스쿼트, 벤치프레스, 오버헤드프레스 등 여러 동작에 쓰이며, 균형 잡기보다는 순수한 힘 기르기에 집중할 수 있습니다.",
+    "howToUse": "1) 할 동작(스쿼트/벤치 등)에 맞게 바 높이와 벤치 위치를 조절한다. 2) 바를 잡고 고정핀을 풀어 무게를 받는다. 3) 레일을 따라 위·아래로만 움직이도록 동작한다. 4) 끝나면 바를 걸고 고정핀을 다시 걸어 놓는다.",
+    "targetMuscles": [
+      "chest",
+      "back",
+      "shoulders",
+      "quadriceps",
+      "glutes",
+      "triceps",
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop",
+    "alternatives": ["eq-barbell", "eq-dumbbell"]
+  },
+  {
+    "id": "eq-cable-machine",
+    "nameKo": "케이블 머신",
+    "nameEn": "Cable Machine",
+    "category": "근력-상체",
+    "description": "케이블과 다양한 핸들·바를 붙여 팔굽혀펴기, 풀다운, 플라이, 로우 등 수십 가지 상체·코어 운동을 할 수 있는 다용도 기구입니다.",
+    "howToUse": "1) 하고 싶은 운동에 맞게 핸들(바, 로프, D자 등)과 높이(위/중간/아래)를 고른다. 2) 한쪽 또는 양쪽으로 당기거나 밀어서 동작한다. 3) 케이블이 당기는 방향과 몸 각도를 바꾸면 자극 부위가 달라진다.",
+    "targetMuscles": [
+      "chest",
+      "back",
+      "shoulders",
+      "biceps",
+      "triceps",
+      "abs",
+      "obliques"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop",
+    "alternatives": ["eq-dumbbell", "eq-resistance-band"]
+  },
+  {
+    "id": "eq-rowing-machine",
+    "nameKo": "로잉머신",
+    "nameEn": "Rowing Machine",
+    "category": "유산소",
+    "description": "노 젓는 동작으로 전신을 쓰는 유산소 기구입니다. 다리·등·팔을 함께 쓰며 심폐능력과 상체·하체 근지구력을 키울 수 있습니다.",
+    "howToUse": "1) 발을 스트랩에 고정하고 핸들을 잡는다. 2) 다리를 폈다 굽히는 동작과 함께 핸들을 배 쪽으로 당긴다. 3) 당길 때 어깨를 뒤로 모으고, 보낼 때 팔→몸통→다리 순으로 천천히 보낸다. 4) 리듬에 맞춰 반복한다.",
+    "targetMuscles": [
+      "back",
+      "quadriceps",
+      "hamstrings",
+      "glutes",
+      "biceps",
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop",
+    "alternatives": ["eq-treadmill", "eq-dumbbell"]
+  },
+  {
+    "id": "eq-dumbbell",
+    "nameKo": "덤벨",
+    "nameEn": "Dumbbell",
+    "category": "근력-상체",
+    "description": "한 손에 하나씩 드는 자유 중량입니다. 무게와 각도 조절이 자유로워 가슴, 등, 어깨, 팔, 코어 등 전신 운동에 쓰이며, 헬스장마다 2kg~50kg 이상 구비되어 있습니다.",
+    "howToUse": "1) 운동별로 적당한 무게를 고른다. 2) 자세(서기, 앉기, 눕기)와 그립을 정한 뒤, 통제된 속도로 들어 올리거나 밀고 당긴다. 3) 반대쪽으로 내릴 때도 힘을 빼지 않고 천천히 내린다.",
+    "targetMuscles": [
+      "chest",
+      "back",
+      "shoulders",
+      "biceps",
+      "triceps",
+      "abs",
+      "obliques",
+      "quadriceps",
+      "glutes"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop",
+    "alternatives": ["eq-kettlebell", "eq-resistance-band"]
+  },
+  {
+    "id": "eq-kettlebell",
+    "nameKo": "케틀벨",
+    "nameEn": "Kettlebell",
+    "category": "근력-상체",
+    "description": "손잡이가 달린 주머니 모양의 무게추입니다. 스윙, 고블릿 스쿼트, 터키쉬 겟업 등 동적인 동작에 많이 쓰이며, 전신 근력과 순발력·유연성 향상에 적합합니다.",
+    "howToUse": "1) 운동에 맞는 무게(보통 8~24kg)를 고른다. 2) 스윙: 허리·엉덩이로 흔들어 가슴 높이까지 올렸다 내린다. 3) 다른 동작은 각 운동별 자세와 호흡을 지키며 반복한다.",
+    "targetMuscles": [
+      "glutes",
+      "hamstrings",
+      "back",
+      "shoulders",
+      "abs",
+      "quadriceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop",
+    "alternatives": ["eq-dumbbell"]
+  },
+  {
+    "id": "eq-leg-extension",
+    "nameKo": "레그익스텐션",
+    "nameEn": "Leg Extension",
+    "category": "근력-하체",
+    "description": "앉은 자세에서 무릎을 펴서 대퇴사두근(앞쪽 허벅지)을 집중적으로 강화하는 기구입니다. 레그컬과 함께 하체 앞·뒤 균형을 맞출 때 씁니다.",
+    "howToUse": "1) 시트에 등을 붙이고 롤러를 발목 위에 맞춘다. 2) 무릎을 펴서 다리를 들어 올린다. 3) 올린 자리에서 1초 정도 수축했다가 천천히 내린다. 4) 내릴 때 무릎을 완전히 풀지 않고 긴장을 유지하며 반복한다.",
+    "targetMuscles": [
+      "quadriceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop",
+    "alternatives": ["eq-dumbbell", "eq-leg-press"]
+  },
+  {
+    "id": "eq-pec-deck",
+    "nameKo": "펙덱 플라이",
+    "nameEn": "Pec Deck / Chest Fly Machine",
+    "category": "근력-상체",
+    "description": "앉은 자세에서 두 팔을 앞으로 모아 가슴(대흉근) 안쪽과 앞어깨를 자극하는 머신입니다. 가슴 벌어지는 느낌으로 수축하는 동작에 특화되어 있습니다.",
+    "howToUse": "1) 등과 머리를 시트에 붙이고, 팔꿈치가 패드에 닿도록 높이를 조절한다. 2) 팔을 벌린 상태에서 시작해, 가슴으로 모으는 느낌으로 패드를 앞으로 모은다. 3) 가슴 수축을 1초 정도 유지한 뒤 천천히 벌리며 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop",
+    "alternatives": ["eq-cable-machine", "eq-dumbbell"]
+  },
+  {
+    "id": "eq-bike",
+    "nameKo": "고정식 자전거",
+    "nameEn": "Stationary Bike",
+    "category": "유산소",
+    "description": "실내에서 페달을 돌리는 유산소 기구입니다. 무릎 부담이 적어 런닝보다 관절에 무리가 덜하며, 저항 조절로 강도를 맞출 수 있습니다.",
+    "howToUse": "1) 안장 높이를 허벅지가 수평에 가깝게 조절한다. 2) 페달에 발을 고정하고 저항(레벨)을 설정한다. 3) 일정한 케이던스(분당 60~90회)로 페달링한다. 4) 끝날 때 저항을 낮추고 5분 정도 쿨다운한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "hamstrings",
+      "glutes",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-stepper",
+    "nameKo": "스텝퍼",
+    "nameEn": "Stepper",
+    "category": "유산소",
+    "description": "두 발판을 번갈아 밟아 올라가는 동작을 반복하는 유산소 기구입니다. 하체와 엉덩이, 심폐능력 향상에 도움이 됩니다.",
+    "howToUse": "1) 손잡이를 잡고 발을 발판에 올린다. 2) 한 발씩 번갈아 밟아 내려가는 느낌으로 반복한다. 3) 난이도(저항)를 조절해 강도를 맞춘다. 4) 무릎이 발끝을 넘지 않도록 각도를 유지한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-elliptical",
+    "nameKo": "일립티컬",
+    "nameEn": "Elliptical",
+    "category": "유산소",
+    "description": "타원형 궤적으로 발판이 움직이는 유산소 기구입니다. 달리기와 비슷하지만 착지 충격이 없어 관절 보호에 좋습니다.",
+    "howToUse": "1) 손잡이를 잡고 발판에 올라선다. 2) 앞뒤로 페달을 밟는 동작을 반복한다. 3) 저항과 경사를 조절해 강도를 맞춘다. 4) 상체는 흔들리지 않게 고정하고 하체만 움직인다.",
+    "targetMuscles": [
+      "quadriceps",
+      "hamstrings",
+      "glutes",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-calf-raise",
+    "nameKo": "카프 레이즈 머신",
+    "nameEn": "Calf Raise Machine",
+    "category": "근력-하체",
+    "description": "서서 또는 앉아서 발목을 세워 종아리(비복근·가자미근)를 강화하는 기구입니다. 스탠딩·시티드 두 종류가 있습니다.",
+    "howToUse": "1) 어깨가 패드 아래에 오도록 맞추고 발판에 발 앞부분만 올린다. 2) 발목을 세워 몸을 들어 올린다. 3) 최상단에서 1초 수축 후 천천히 내린다. 4) 끝까지 내려 발목 스트레치를 주었다가 반복한다.",
+    "targetMuscles": [
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-hip-abduction",
+    "nameKo": "힙 어덕션",
+    "nameEn": "Hip Abduction Machine",
+    "category": "근력-하체",
+    "description": "앉은 자세에서 두 다리를 바깥으로 벌려 엉덩이 옆쪽(중둔근)과 넓적다리 바깥쪽을 강화하는 기구입니다.",
+    "howToUse": "1) 시트에 앉아 양쪽 패드가 무릎 바깥에 닿도록 맞춘다. 2) 두 다리를 바깥으로 벌려 패드를 밀어낸다. 3) 끝에서 1초 수축 후 천천히 모은다. 4) 패드가 완전히 닿기 전에 다시 벌리며 반복한다.",
+    "targetMuscles": [
+      "glutes"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-hip-adduction",
+    "nameKo": "힙 압덕션",
+    "nameEn": "Hip Adduction Machine",
+    "category": "근력-하체",
+    "description": "앉은 자세에서 두 다리를 안쪽으로 모아 넓적다리 안쪽(내전근)을 강화하는 기구입니다. 힙 어덕션과 짝으로 쓰입니다.",
+    "howToUse": "1) 시트에 앉아 양쪽 패드가 무릎 안쪽에 닿도록 맞춘다. 2) 두 다리를 안으로 모아 패드를 눌러 맞춘다. 3) 수축을 1초 유지한 뒤 천천히 벌린다. 4) 반복한다.",
+    "targetMuscles": [
+      "quadriceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-hack-squat",
+    "nameKo": "해크 스쿼트",
+    "nameEn": "Hack Squat Machine",
+    "category": "근력-하체",
+    "description": "기울어진 플랫폼에 어깨를 대고 스쿼트하는 기구입니다. 하체 집중 자극에 좋고, 허리 부담이 적습니다.",
+    "howToUse": "1) 어깨가 패드에 닿도록 세팅하고 발을 어깨 너비로 발판에 놓는다. 2) 고정핀을 풀고 무릎을 굽혀 내려간다. 3) 허벅지가 수평 근처까지 내려갔다가 발로 밀어 올라선다. 4) 무릎을 완전히 펴지 않고 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-seated-row",
+    "nameKo": "시티드 로우",
+    "nameEn": "Seated Row Machine",
+    "category": "근력-상체",
+    "description": "앉아서 케이블이나 그립을 배 쪽으로 당겨 등 중앙과 이두근을 강화하는 기구입니다. 등 두께를 키우는 대표 동작입니다.",
+    "howToUse": "1) 발판에 발을 올리고 가슴을 펴서 앉는다. 2) 그립을 잡고 견갑골을 뒤로 모으며 배 쪽으로 당긴다. 3) 배에 닿을 정도로 당긴 뒤 1초 수축한다. 4) 천천히 손을 뻗으며 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-t-bar-row",
+    "nameKo": "T바 로우",
+    "nameEn": "T-Bar Row",
+    "category": "근력-상체",
+    "description": "한쪽 끝이 고정된 바에 플레이트를 올리고 당겨서 등과 이두근을 강화하는 기구입니다.",
+    "howToUse": "1) 바 끝에 플레이트를 올리고, 스탠스(넓이)를 조절한 뒤 그립을 잡는다. 2) 허리를 세우고 바를 배 쪽으로 당긴다. 3) 등으로 당긴다는 느낌으로 수축 후 천천히 내린다. 4) 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-rear-delt",
+    "nameKo": "리어 델트 머신",
+    "nameEn": "Rear Delt Machine",
+    "category": "근력-상체",
+    "description": "앉아서 두 팔을 뒤로 벌려 어깨 뒤쪽(후면 삼두)을 강화하는 머신입니다. 등·어깨 라인을 만드는 데 도움이 됩니다.",
+    "howToUse": "1) 시트에 앉아 가슴이 패드에 닿도록 맞춘다. 2) 팔꿈치를 살짝 굽히고 패드를 뒤로 벌린다. 3) 어깨 뒤쪽이 수축되는 걸 느끼며 1초 유지 후 천천히 돌아온다. 4) 반복한다.",
+    "targetMuscles": [
+      "shoulders",
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-pull-up-bar",
+    "nameKo": "풀업 바",
+    "nameEn": "Pull-Up Bar",
+    "category": "근력-상체",
+    "description": "매달려서 몸을 당겨 올리는 맨몸·상체 기구입니다. 등과 이두근, 코어를 함께 쓰며 다양한 그립으로 자극을 바꿀 수 있습니다.",
+    "howToUse": "1) 바를 어깨보다 넓게(또는 좁게) 잡고 매달린다. 2) 가슴을 펴고 견갑골을 내린 뒤, 등으로 몸을 올린다. 3) 턱이 바를 넘을 정도까지 올렸다가 천천히 내린다. 4) 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps",
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-dip-bar",
+    "nameKo": "딥스 바",
+    "nameEn": "Dip Bar",
+    "category": "근력-상체",
+    "description": "두 바 사이에 손을 짚고 몸을 내렸다 올리는 맨몸 기구입니다. 가슴 아래쪽과 삼두근 강화에 효과적입니다.",
+    "howToUse": "1) 두 바를 잡고 몸을 들어 올린다. 2) 팔꿈치를 굽혀 몸을 내린다. 3) 가슴·삼두가 스트레치되는 지점까지 내렸다가 밀어 올린다. 4) 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "triceps",
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-barbell",
+    "nameKo": "바벨",
+    "nameEn": "Barbell",
+    "category": "근력-상체",
+    "description": "긴 봉 양쪽에 플레이트를 끼워 쓰는 자유 중량입니다. 벤치프레스, 스쿼트, 데드리프트 등 대표 종목에 쓰이며, 20kg(올림픽 바)가 표준입니다.",
+    "howToUse": "1) 운동에 맞는 그립(오버/언더/넓이)을 정한다. 2) 무게를 잡고 자세를 만든 뒤, 통제된 속도로 들어 올리거나 밀고 당긴다. 3) 내릴 때도 긴장을 유지하며 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "back",
+      "shoulders",
+      "biceps",
+      "triceps",
+      "quadriceps",
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-resistance-band",
+    "nameKo": "레지스턴스 밴드",
+    "nameEn": "Resistance Band",
+    "category": "근력-상체",
+    "description": "고무 밴드를 당기거나 밟아 저항을 주는 도구입니다. 가벼워서 집·여행에서도 쓰기 좋고, 각도에 따라 자극을 다양하게 줄 수 있습니다.",
+    "howToUse": "1) 밴드를 손·발·고정대에 걸고 당기는 방향을 정한다. 2) 밴드가 늘어나는 구간에서 힘을 주어 동작한다. 3) 줄어들 때도 힘을 빼지 않고 천천히 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "back",
+      "shoulders",
+      "biceps",
+      "triceps",
+      "glutes",
+      "quadriceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-tricep-dip-machine",
+    "nameKo": "트라이셉스 딥 머신",
+    "nameEn": "Tricep Dip Machine",
+    "category": "근력-상체",
+    "description": "앉아서 두 손으로 바를 밀어 삼두근을 강화하는 머신입니다. 딥스와 비슷한 동작이지만 무게 조절이 쉽습니다.",
+    "howToUse": "1) 시트에 앉고 바를 잡는다. 2) 팔을 펴서 바를 아래로 밀어 내린다. 3) 삼두 수축을 1초 유지한 뒤 천천히 굽힌다. 4) 반복한다.",
+    "targetMuscles": [
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-bicep-curl-machine",
+    "nameKo": "바이셉 컬 머신",
+    "nameEn": "Bicep Curl Machine",
+    "category": "근력-상체",
+    "description": "앉아서 팔꿈치를 고정한 채 바를 어깨 쪽으로 당겨 이두근을 강화하는 머신입니다.",
+    "howToUse": "1) 시트에 앉고 팔꿈치가 패드에 닿도록 맞춘다. 2) 바를 잡고 이두로 당겨 올린다. 3) 수축을 1초 유지한 뒤 천천히 내린다. 4) 반복한다.",
+    "targetMuscles": [
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-shoulder-press-machine",
+    "nameKo": "숄더 프레스 머신",
+    "nameEn": "Shoulder Press Machine",
+    "category": "근력-상체",
+    "description": "앉아서 위로 밀어 어깨(삼두)를 강화하는 머신입니다. 바벨·덤벨 오버헤드 프레스와 비슷한 동작입니다.",
+    "howToUse": "1) 시트에 등을 붙이고 핸들이 어깨 높이에 오도록 맞춘다. 2) 핸들을 위로 밀어 올린다. 3) 팔을 완전히 펴지 않고 1초 수축 후 내린다. 4) 반복한다.",
+    "targetMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-incline-bench",
+    "nameKo": "인클라인 벤치",
+    "nameEn": "Incline Bench",
+    "category": "근력-상체",
+    "description": "등받이가 기울어진 벤치입니다. 가슴 윗부분(상흉)과 어깨 앞쪽 자극에 좋아 인클라인 벤치프레스·덤벨 프레스에 씁니다.",
+    "howToUse": "1) 각도는 30~45도가 일반적이다. 2) 등을 벤치에 붙이고 바벨·덤벨을 가슴 위에서 밀어 올린다. 3) 내릴 때 가슴 윗부분이 스트레치되게 한다. 4) 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "shoulders",
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-decline-bench",
+    "nameKo": "디클라인 벤치",
+    "nameEn": "Decline Bench",
+    "category": "근력-상체",
+    "description": "머리가 아래로 기울어진 벤치입니다. 가슴 아래쪽(하흉) 자극에 특화되어 디클라인 벤치프레스에 씁니다.",
+    "howToUse": "1) 머리가 낮은 쪽에 눕고 발을 고정한다. 2) 바벨·덤벨을 가슴 아래쪽으로 내렸다가 밀어 올린다. 3) 어깨에 무리가 가지 않게 각도를 조절한다. 4) 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-cable-crossover",
+    "nameKo": "케이블 크로스오버",
+    "nameEn": "Cable Crossover",
+    "category": "근력-상체",
+    "description": "양쪽 케이블을 앞에서 모아 가슴·어깨를 자극하는 기구입니다. 플라이·푸시·풀다운 등 다양한 각도로 쓸 수 있습니다.",
+    "howToUse": "1) 케이블 높이를 가슴·어깨에 맞춘다. 2) D자 핸들을 잡고 가슴 앞으로 모은다(플라이). 3) 수축을 느끼며 1초 유지 후 천천히 벌린다. 4) 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "shoulders",
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-preacher-curl-bench",
+    "nameKo": "프리쳐 컬 벤치",
+    "nameEn": "Preacher Curl Bench",
+    "category": "근력-상체",
+    "description": "팔꿈치를 패드에 대고 바·덤벨을 올려 이두근을 집중 자극하는 벤치입니다. 흔들림을 줄여 이두만 쓰기 좋습니다.",
+    "howToUse": "1) 팔꿈치를 패드에 올리고 바를 잡는다. 2) 이두로만 당겨 올린다. 3) 수축 후 천천히 내린다. 4) 반복한다.",
+    "targetMuscles": [
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-leg-raise",
+    "nameKo": "레그 레이즈",
+    "nameEn": "Leg Raise",
+    "category": "코어",
+    "description": "매달리거나 등을 대고 다리를 들어 올려 복부 하부를 강화하는 동작입니다. 풀업 바나 벤치, 레그 레이즈 머신에서 할 수 있습니다.",
+    "howToUse": "1) 바에 매달리거나 등을 대고 누운 자세를 만든다. 2) 다리를 곧게(또는 굽혀) 들어 올린다. 3) 복부 하부가 수축되는 걸 느끼며 1초 유지 후 내린다. 4) 반복한다.",
+    "targetMuscles": [
+      "abs",
+      "obliques"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-ab-wheel",
+    "nameKo": "앱 휠",
+    "nameEn": "Ab Wheel",
+    "category": "코어",
+    "description": "작은 바퀴를 앞으로 굴려 복부와 코어를 강화하는 도구입니다. 플랭크·크런치와 함께 코어 안정화에 좋습니다.",
+    "howToUse": "1) 바닥에 무릎을 대고 휠을 잡는다. 2) 복부에 힘을 주며 휠을 앞으로 굴린다. 3) 한계 지점까지 갔다가 복부로 당겨 돌아온다. 4) 반복한다.",
+    "targetMuscles": [
+      "abs",
+      "obliques",
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-mini-band",
+    "nameKo": "미니 밴드",
+    "nameEn": "Mini Band",
+    "category": "근력-상체",
+    "description": "작은 고무 루프로 힙·엉덩이·어깨 등 작은 근육군을 활성화할 때 씁니다. 워밍업이나 보조 도구로 자주 쓰입니다.",
+    "howToUse": "1) 무릎·발목·손목 등에 걸고 밴드가 늘어나도록 동작한다. 2) 힙 브릿지, 클램셸, 밴드 워크 등에 사용한다. 3) 반복한다.",
+    "targetMuscles": [
+      "glutes",
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-foam-roller",
+    "nameKo": "폼 롤러",
+    "nameEn": "Foam Roller",
+    "category": "기타",
+    "description": "원통형 폼으로 근육을 굴려 마사지·스트레칭하는 도구입니다. 운동 전후 이완과 유연성 향상에 씁니다.",
+    "howToUse": "1) 롤러 위에 목표 부위(허벅지, 등, 종아리 등)를 올린다. 2) 천천히 굴리며 통증이 있는 지점에서 20~30초 정지한다. 3) 호흡을 하며 이완한다.",
+    "targetMuscles": [],
+    "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-trx",
+    "nameKo": "TRX",
+    "nameEn": "TRX Suspension Trainer",
+    "category": "근력-상체",
+    "description": "스트랩을 매달고 몸무게로 저항을 주는 서스펜션 트레이닝 도구입니다. 전신·코어·밸런스 운동에 쓰입니다.",
+    "howToUse": "1) 스트랩 길이를 조절하고 손잡이(또는 발 고정)를 잡는다. 2) 각도와 자세를 바꿔 푸시업, 로우, 플랭크 등을 한다. 3) 몸 각도가 낮을수록 난이도가 올라간다.",
+    "targetMuscles": [
+      "chest",
+      "back",
+      "shoulders",
+      "abs",
+      "quadriceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-squat-rack",
+    "nameKo": "스쿼트 랙",
+    "nameEn": "Squat Rack / Power Rack",
+    "category": "근력-상체",
+    "description": "바벨을 걸어두고 스쿼트·벤치프레스·오버헤드프레스 등을 하는 랙입니다. 안전 바가 있어 낙상 방지에 유리합니다.",
+    "howToUse": "1) 바 높이와 안전 바 높이를 조절한다. 2) 바벨을 어깨에 올리거나 내려서 동작한다. 3) 실패 시 안전 바에 바를 걸어 둔다. 4) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "back",
+      "chest",
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-flat-bench",
+    "nameKo": "평벤치",
+    "nameEn": "Flat Bench",
+    "category": "근력-상체",
+    "description": "수평인 벤치로 벤치프레스, 덤벨 플라이, 인클라인/디클라인 없이 가슴 운동에 씁니다.",
+    "howToUse": "1) 등을 벤치에 붙이고 발을 바닥에 고정한다. 2) 바벨·덤벨을 가슴 쪽으로 내렸다가 밀어 올린다. 3) 어깨가 말리지 않게 한다. 4) 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "triceps",
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-olympic-bar",
+    "nameKo": "올림픽 바벨",
+    "nameEn": "Olympic Barbell",
+    "category": "근력-상체",
+    "description": "국제 규격(2.2m, 20kg)의 바벨입니다. 회전 소관이 있어 스냅·클린 등 동작에 적합하며, 대형 플레이트를 끼웁니다.",
+    "howToUse": "1) 그립 위치와 손 방향을 정한 뒤 무게를 잡는다. 2) 동작별(스쿼트, 데드, 벤치 등) 자세를 맞추고 반복한다. 3) 내릴 때도 통제한다.",
+    "targetMuscles": [
+      "chest",
+      "back",
+      "shoulders",
+      "quadriceps",
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-ez-bar",
+    "nameKo": "이지바",
+    "nameEn": "EZ Bar",
+    "category": "근력-상체",
+    "description": "중간이 구부러진 바로, 바이셉 컬·트라이셉스 익스텐션 등에 쓰입니다. 손목 부담이 직바보다 적습니다.",
+    "howToUse": "1) 굽은 부분을 잡고 컬·익스텐션 동작을 한다. 2) 손목이 꺾이지 않게 각도를 유지한다. 3) 반복한다.",
+    "targetMuscles": [
+      "biceps",
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-hex-bar",
+    "nameKo": "헥스바",
+    "nameEn": "Hex Bar / Trap Bar",
+    "category": "근력-하체",
+    "description": "육각형 프레임 안에 들어가서 들거나 들어 올리는 바입니다. 데드리프트·슈러그에 쓰이며, 허리 부담이 직바 데드보다 적습니다.",
+    "howToUse": "1) 프레임 안에 들어가 손잡이를 잡는다. 2) 허리를 세우고 힘차게 일어선다. 3) 내릴 때 허리가 굽지 않게 한다. 4) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "hamstrings",
+      "back",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-assault-bike",
+    "nameKo": "어설트 바이크",
+    "nameEn": "Assault Bike",
+    "category": "유산소",
+    "description": "손과 발을 함께 쓰는 고강도 유산소 기구입니다. 짧은 시간에 높은 심박과 칼로리 소모가 나와 HIIT에 자주 씁니다.",
+    "howToUse": "1) 페달을 밟으며 동시에 손잡이를 앞뒤로 당긴다. 2) 강도와 시간을 정해 인터벌로 진행한다. 3) 끝날 때 쿨다운한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "hamstrings",
+      "glutes",
+      "shoulders",
+      "biceps",
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-jump-rope",
+    "nameKo": "줄넘기",
+    "nameEn": "Jump Rope",
+    "category": "유산소",
+    "description": "줄을 넘으며 심폐와 하체 순발력, 코어를 쓰는 유산소 도구입니다. 공간이 적어도 할 수 있어 편합니다.",
+    "howToUse": "1) 줄 길이를 겨드랑이 아래까지 맞춘다. 2) 손목으로 줄을 돌리며 리듬에 맞춰 뛴다. 3) 시간·횟수·패턴을 바꿔 강도를 조절한다.",
+    "targetMuscles": [
+      "calves",
+      "quadriceps",
+      "shoulders",
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-medicine-ball",
+    "nameKo": "메디신볼",
+    "nameEn": "Medicine Ball",
+    "category": "근력-상체",
+    "description": "무게가 나가는 공으로 던지기·들어 올리기·트위스트 등 동적 코어·전신 운동에 씁니다.",
+    "howToUse": "1) 무게를 고르고 던지기·스쿼트 스로우·트위스트 등 동작을 한다. 2) 코어를 잡고 반복한다.",
+    "targetMuscles": [
+      "abs",
+      "obliques",
+      "shoulders",
+      "quadriceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-bosu",
+    "nameKo": "보수볼",
+    "nameEn": "BOSU Ball",
+    "category": "코어",
+    "description": "반구형 도미 위에서 균형을 잡으며 운동하는 도구입니다. 불안정한 면으로 코어·밸런스·재활에 씁니다.",
+    "howToUse": "1) 평면 또는 둥근 면을 위로 두고 서거나 엎드린다. 2) 스쿼트·플랭크·푸시업 등을 하며 균형을 유지한다. 3) 반복한다.",
+    "targetMuscles": [
+      "abs",
+      "glutes",
+      "quadriceps",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-stability-ball",
+    "nameKo": "스위스볼",
+    "nameEn": "Stability Ball",
+    "category": "코어",
+    "description": "큰 고무 공으로 플랭크·크런치·히프 레이즈 등을 하며 코어와 균형을 강화하는 도구입니다.",
+    "howToUse": "1) 크기에 맞는 볼을 고르고 허벅지가 수평이 되게 앉는다. 2) 크런치·플랭크·히프 레이즈 등을 한다. 3) 반복한다.",
+    "targetMuscles": [
+      "abs",
+      "obliques",
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-landmine",
+    "nameKo": "랜드마인",
+    "nameEn": "Landmine",
+    "category": "근력-상체",
+    "description": "바 한쪽 끝을 고정하고 반대쪽을 들어 올리거나 밀어서 다양한 각도로 상체·코어를 강화하는 기구입니다.",
+    "howToUse": "1) 바 끝을 랜드마인 홀더에 끼운다. 2) 로우·프레스·트위스트 등 동작을 한다. 3) 반복한다.",
+    "targetMuscles": [
+      "shoulders",
+      "chest",
+      "back",
+      "abs",
+      "obliques"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-grip-strengthener",
+    "nameKo": "그립 강화기",
+    "nameEn": "Grip Strengthener",
+    "category": "기타",
+    "description": "손가락으로 눌러 손·전완 근력을 키우는 작은 도구입니다. 데드리프트·풀업 그립 보강에 도움이 됩니다.",
+    "howToUse": "1) 손에 맞는 저항으로 고른다. 2) 손가락으로 꽉 눌렀다 놓는다. 3) 반복한다.",
+    "targetMuscles": [],
+    "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-plate-loaded-row",
+    "nameKo": "플레이트 로딩 로우",
+    "nameEn": "Plate Loaded Row",
+    "category": "근력-상체",
+    "description": "플레이트를 직접 올려 쓰는 로우 머신입니다. 등 두께와 이두근 강화에 씁니다.",
+    "howToUse": "1) 시트에 앉고 그립을 잡는다. 2) 플레이트를 올려 무게를 맞춘다. 3) 배 쪽으로 당긴다. 4) 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-chest-supported-row",
+    "nameKo": "체스트 서포트 로우",
+    "nameEn": "Chest Supported Row",
+    "category": "근력-상체",
+    "description": "가슴을 패드에 대고 앉아 당기는 로우 머신입니다. 허리 부담이 적어 등에 집중할 수 있습니다.",
+    "howToUse": "1) 가슴을 패드에 붙이고 그립을 잡는다. 2) 등으로 당긴다. 3) 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-back-extension",
+    "nameKo": "백 익스텐션",
+    "nameEn": "Back Extension",
+    "category": "근력-하체",
+    "description": "엎드려서 상체를 들어 올려 하부 등과 엉덩이를 강화하는 기구입니다.",
+    "howToUse": "1) 패드에 엉덩이를 맞추고 상체를 내린다. 2) 등과 엉덩이로 들어 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "back",
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-glute-hyper",
+    "nameKo": "글루트 하이퍼",
+    "nameEn": "Glute Hyperextension",
+    "category": "근력-하체",
+    "description": "엉덩이와 햄스트링을 집중 강화하는 하이퍼익스텐션 기구입니다.",
+    "howToUse": "1) 패드에 엉덩이를 맞추고 고정한다. 2) 다리를 뒤로 들어 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-reverse-hyper",
+    "nameKo": "리버스 하이퍼",
+    "nameEn": "Reverse Hyper",
+    "category": "근력-하체",
+    "description": "엎드린 자세에서 다리를 뒤로 들어 올려 엉덩이와 햄스트링을 강화하는 기구입니다.",
+    "howToUse": "1) 엎드려 패드에 몸을 고정한다. 2) 다리를 들어 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-45-leg-press",
+    "nameKo": "45도 레그프레스",
+    "nameEn": "45° Leg Press",
+    "category": "근력-하체",
+    "description": "45도 각도로 세팅된 레그프레스입니다. 하체 밀기에 특화되어 있습니다.",
+    "howToUse": "1) 발판에 발을 놓고 무게를 잡는다. 2) 밀어 올렸다 내린다. 3) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-seated-calf",
+    "nameKo": "시티드 카프 레이즈",
+    "nameEn": "Seated Calf Raise",
+    "category": "근력-하체",
+    "description": "앉아서 종아리를 강화하는 머신입니다. 가자미근에 자극을 줍니다.",
+    "howToUse": "1) 무릎 아래에 패드를 맞추고 발 앞부분을 발판에 올린다. 2) 발목을 세워 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-standing-calf",
+    "nameKo": "스탠딩 카프 레이즈",
+    "nameEn": "Standing Calf Raise",
+    "category": "근력-하체",
+    "description": "서서 종아리를 강화하는 머신입니다. 비복근에 자극을 줍니다.",
+    "howToUse": "1) 어깨를 패드에 넣고 발 앞부분을 올린다. 2) 발목을 세워 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-face-pull",
+    "nameKo": "페이스 풀",
+    "nameEn": "Face Pull",
+    "category": "근력-상체",
+    "description": "케이블을 얼굴 쪽으로 당겨 어깨 후면과 등 상부를 강화하는 동작입니다.",
+    "howToUse": "1) 로프를 잡고 케이블을 얼굴 쪽으로 당긴다. 2) 견갑골을 모은다. 3) 반복한다.",
+    "targetMuscles": [
+      "shoulders",
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-upright-row",
+    "nameKo": "업라이트 로우",
+    "nameEn": "Upright Row",
+    "category": "근력-상체",
+    "description": "서서 바벨·덤벨·케이블을 턱 쪽으로 당겨 어깨와 승모를 강화하는 동작입니다.",
+    "howToUse": "1) 바를 잡고 선다. 2) 팔꿈치를 올리며 바를 턱 근처까지 당긴다. 3) 반복한다.",
+    "targetMuscles": [
+      "shoulders",
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-pull-up-assist",
+    "nameKo": "풀업 어시스트 머신",
+    "nameEn": "Pull-Up Assist Machine",
+    "category": "근력-상체",
+    "description": "무게 추로 몸을 밀어 올려 풀업을 보조하는 머신입니다. 초보자도 풀업 연습이 가능합니다.",
+    "howToUse": "1) 무게를 맞추고 바를 잡는다. 2) 몸을 당겨 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-inverted-row",
+    "nameKo": "인버티드 로우",
+    "nameEn": "Inverted Row",
+    "category": "근력-상체",
+    "description": "바에 매달려 몸을 당겨 올리는 맨몸 동작입니다. 등과 이두근을 강화합니다.",
+    "howToUse": "1) 바를 잡고 발을 앞으로 뻗어 몸을 세운다. 2) 가슴을 바에 붙이도록 당긴다. 3) 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-close-grip-bench",
+    "nameKo": "클로즈 그립 벤치",
+    "nameEn": "Close Grip Bench Press",
+    "category": "근력-상체",
+    "description": "손을 좁게 잡고 하는 벤치프레스입니다. 삼두근 자극이 큽니다.",
+    "howToUse": "1) 바를 어깨 너비보다 좁게 잡는다. 2) 가슴으로 내렸다 밀어 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "triceps",
+      "chest"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-reverse-grip-pulldown",
+    "nameKo": "리버스 그립 풀다운",
+    "nameEn": "Reverse Grip Pulldown",
+    "category": "근력-상체",
+    "description": "손바닥이 얼굴 쪽을 보게 잡고 당기는 풀다운입니다. 등 안쪽과 이두에 좋습니다.",
+    "howToUse": "1) 바를 리버스 그립으로 잡는다. 2) 가슴 위로 당긴다. 3) 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-plate",
+    "nameKo": "플레이트",
+    "nameEn": "Weight Plate",
+    "category": "근력-상체",
+    "description": "바벨·덤벨·머신에 끼우는 원형 무게추입니다. 1.25kg~25kg 등 다양한 무게가 있습니다.",
+    "howToUse": "1) 바에 끼우거나 홀더에 올린다. 2) 필요한 무게만큼 사용한다.",
+    "targetMuscles": [],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-lifting-belt",
+    "nameKo": "리프팅 벨트",
+    "nameEn": "Lifting Belt",
+    "category": "기타",
+    "description": "허리를 감싸 복압을 높여 주는 벨트입니다. 스쿼트·데드리프트 시 허리 보호에 씁니다.",
+    "howToUse": "1) 허리에 감싼 뒤 단단히 조인다. 2) 동작 시 복부에 힘을 주며 호흡한다.",
+    "targetMuscles": [],
+    "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-battle-rope",
+    "nameKo": "배틀 로프",
+    "nameEn": "Battle Rope",
+    "category": "유산소",
+    "description": "두꺼운 로프를 흔들어 전신과 심폐를 쓰는 고강도 도구입니다.",
+    "howToUse": "1) 로프 끝을 잡고 선다. 2) 번갈아 또는 동시에 파동을 만든다. 3) 반복한다.",
+    "targetMuscles": [
+      "shoulders",
+      "biceps",
+      "triceps",
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-climbing-machine",
+    "nameKo": "클라이밍 머신",
+    "nameEn": "Climbing Machine",
+    "category": "유산소",
+    "description": "손과 발로 올라가는 동작을 반복하는 유산소 기구입니다. 전신 지구력에 좋습니다.",
+    "howToUse": "1) 손잡이와 발판을 잡고 올라간다. 2) 리듬에 맞춰 반복한다.",
+    "targetMuscles": [
+      "back",
+      "biceps",
+      "quadriceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-ski-erg",
+    "nameKo": "스키 에르고",
+    "nameEn": "Ski Erg",
+    "category": "유산소",
+    "description": "스키 당기는 동작으로 상체와 코어를 쓰는 유산소 기구입니다.",
+    "howToUse": "1) 핸들을 잡고 당긴다. 2) 리듬에 맞춰 반복한다.",
+    "targetMuscles": [
+      "back",
+      "shoulders",
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-step-box",
+    "nameKo": "스텝 박스",
+    "nameEn": "Step Box",
+    "category": "유산소",
+    "description": "올라갔다 내려오는 스텝 운동에 쓰는 박스입니다. 하체와 심박 강화에 좋습니다.",
+    "howToUse": "1) 박스 앞에 선다. 2) 한 발씩 올렸다 내린다. 3) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-jump-box",
+    "nameKo": "점프 박스",
+    "nameEn": "Jump Box",
+    "category": "근력-하체",
+    "description": "박스 위로 점프해 올라가는 플라이오메트릭 도구입니다. 순발력과 하체에 좋습니다.",
+    "howToUse": "1) 박스 앞에 선다. 2) 점프해 올라선 뒤 내린다. 3) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-rings",
+    "nameKo": "링",
+    "nameEn": "Gymnastic Rings",
+    "category": "근력-상체",
+    "description": "매달린 링으로 푸시업·로우·딥스 등을 하는 맨몸·상체 도구입니다.",
+    "howToUse": "1) 링을 잡고 매달린다. 2) 푸시업·로우·딥스 등 동작을 한다. 3) 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "back",
+      "shoulders",
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-wall-ball",
+    "nameKo": "월볼",
+    "nameEn": "Wall Ball",
+    "category": "코어",
+    "description": "메디신볼을 벽에 던져 올렸다 받으며 스쿼트와 코어를 쓰는 동작입니다.",
+    "howToUse": "1) 볼을 들고 벽을 향해 선다. 2) 스쿼트 후 볼을 벽 위로 던진다. 3) 받으며 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "shoulders",
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-single-leg-curl",
+    "nameKo": "싱글 레그 컬",
+    "nameEn": "Single Leg Curl",
+    "category": "근력-하체",
+    "description": "한 다리씩 레그 컬을 하는 머신 또는 케이블 동작입니다.",
+    "howToUse": "1) 한 다리만 롤러에 맞춘다. 2) 무릎을 굽혀 당긴다. 3) 반복 후 반대쪽.",
+    "targetMuscles": [
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-stiff-leg-dead",
+    "nameKo": "스티프 레그 데드리프트",
+    "nameEn": "Stiff Leg Deadlift",
+    "category": "근력-하체",
+    "description": "무릎을 거의 펴고 허리만 굽혀 햄스트링과 하부 등을 강화하는 바벨·덤벨 동작입니다.",
+    "howToUse": "1) 바벨을 잡고 선다. 2) 무릎을 펴고 허리만 굽혀 내렸다가 일어선다. 3) 반복한다.",
+    "targetMuscles": [
+      "hamstrings",
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-romanian-dead",
+    "nameKo": "루마니안 데드리프트",
+    "nameEn": "Romanian Deadlift",
+    "category": "근력-하체",
+    "description": "무릎을 살짝만 굽히고 엉덩이를 뒤로 빼며 햄스트링과 엉덩이를 강화하는 동작입니다.",
+    "howToUse": "1) 바벨을 잡고 선다. 2) 엉덩이를 뒤로 빼며 내린다. 3) 반복한다.",
+    "targetMuscles": [
+      "hamstrings",
+      "glutes",
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-bulgarian-split",
+    "nameKo": "불가리안 스플릿 스쿼트",
+    "nameEn": "Bulgarian Split Squat",
+    "category": "근력-하체",
+    "description": "뒷발을 벤치에 올리고 한 다리로 스쿼트하는 동작입니다. 덤벨·바벨로 할 수 있습니다.",
+    "howToUse": "1) 뒷발을 벤치에 올린다. 2) 앞다리로 스쿼트한다. 3) 반복 후 반대쪽.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-goblet-squat",
+    "nameKo": "고블릿 스쿼트",
+    "nameEn": "Goblet Squat",
+    "category": "근력-하체",
+    "description": "덤벨이나 케틀벨을 가슴 앞에 들고 하는 스쿼트입니다. 하체와 코어에 좋습니다.",
+    "howToUse": "1) 무게를 가슴 앞에 든다. 2) 스쿼트했다 일어선다. 3) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-front-raise",
+    "nameKo": "프론트 레이즈",
+    "nameEn": "Front Raise",
+    "category": "근력-상체",
+    "description": "덤벨이나 케이블을 앞으로 들어 올려 어깨 앞쪽을 강화하는 동작입니다.",
+    "howToUse": "1) 덤벨을 잡고 선다. 2) 팔을 앞으로 들어 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-lateral-raise",
+    "nameKo": "레터럴 레이즈",
+    "nameEn": "Lateral Raise",
+    "category": "근력-상체",
+    "description": "덤벨을 옆으로 들어 올려 어깨 옆쪽(측면 삼두)을 강화하는 동작입니다.",
+    "howToUse": "1) 덤벨을 잡고 선다. 2) 팔을 옆으로 들어 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "shoulders"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-shrug",
+    "nameKo": "슈러그",
+    "nameEn": "Shrug",
+    "category": "근력-상체",
+    "description": "어깨를 으쓱 들어 올려 승모근을 강화하는 동작입니다. 바벨·덤벨·헥스바로 합니다.",
+    "howToUse": "1) 바를 잡고 선다. 2) 어깨만 올렸다 내린다. 3) 반복한다.",
+    "targetMuscles": [
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-cable-curl",
+    "nameKo": "케이블 컬",
+    "nameEn": "Cable Curl",
+    "category": "근력-상체",
+    "description": "케이블을 당겨 이두근을 강화하는 동작입니다. 전 구간 저항이 유지됩니다.",
+    "howToUse": "1) 케이블을 아래에 고정하고 바를 잡는다. 2) 이두로 당겨 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "biceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-tricep-extension",
+    "nameKo": "트라이셉스 익스텐션",
+    "nameEn": "Tricep Extension",
+    "category": "근력-상체",
+    "description": "덤벨이나 케이블로 팔을 펴 삼두근을 강화하는 동작입니다.",
+    "howToUse": "1) 무게를 머리 뒤나 위에 든다. 2) 팔꿈치만 굽혔다 펴며 삼두를 수축한다. 3) 반복한다.",
+    "targetMuscles": [
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-hip-thrust",
+    "nameKo": "힙 스러스트",
+    "nameEn": "Hip Thrust",
+    "category": "근력-하체",
+    "description": "등을 벤치에 대고 엉덩이를 밀어 올려 글루트를 강화하는 동작입니다. 바벨·밴드 사용.",
+    "howToUse": "1) 등 위쪽을 벤치에 대고 바벨을 엉덩이에 올린다. 2) 엉덩이를 밀어 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-glute-bridge",
+    "nameKo": "글루트 브릿지",
+    "nameEn": "Glute Bridge",
+    "category": "근력-하체",
+    "description": "누워서 엉덩이를 들어 올려 글루트와 코어를 강화하는 동작입니다.",
+    "howToUse": "1) 등을 대고 누워 다리를 굽힌다. 2) 엉덩이를 밀어 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-cable-crunch",
+    "nameKo": "케이블 크런치",
+    "nameEn": "Cable Crunch",
+    "category": "코어",
+    "description": "케이블을 당겨 복부를 수축하는 크런치입니다. 저항이 일정해 복근에 좋습니다.",
+    "howToUse": "1) 로프를 잡고 무릎을 꿇는다. 2) 복부로 접어 당긴다. 3) 반복한다.",
+    "targetMuscles": [
+      "abs",
+      "obliques"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-dead-bug",
+    "nameKo": "데드 버그",
+    "nameEn": "Dead Bug",
+    "category": "코어",
+    "description": "등을 대고 누워 팔과 다리를 반대쪽씩 움직이며 코어를 강화하는 동작입니다.",
+    "howToUse": "1) 등을 대고 누워 팔·다리를 든다. 2) 한쪽 팔과 반대쪽 다리를 내렸다 든다. 3) 반복한다.",
+    "targetMuscles": [
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-plank",
+    "nameKo": "플랭크",
+    "nameEn": "Plank",
+    "category": "코어",
+    "description": "엎드려 팔꿈치와 발끝으로 버티며 코어를 강화하는 동작입니다.",
+    "howToUse": "1) 엎드려 팔꿈치와 발끝으로 지탱한다. 2) 허리가 꺾이지 않게 30초~1분 유지한다.",
+    "targetMuscles": [
+      "abs",
+      "obliques"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-v-up",
+    "nameKo": "V업",
+    "nameEn": "V-Up",
+    "category": "코어",
+    "description": "누워서 상체와 다리를 동시에 들어 V자 모양을 만드는 복부 동작입니다.",
+    "howToUse": "1) 등을 대고 누워 팔과 다리를 편다. 2) 동시에 들어 올려 V자를 만든다. 3) 반복한다.",
+    "targetMuscles": [
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-dumbbell-rack",
+    "nameKo": "덤벨 랙",
+    "nameEn": "Dumbbell Rack",
+    "category": "기타",
+    "description": "덤벨을 보관·진열하는 랙입니다. 무게별로 꺼내 쓸 수 있습니다.",
+    "howToUse": "1) 필요한 무게의 덤벨을 랙에서 꺼낸다. 2) 운동 후 제자리에 둔다.",
+    "targetMuscles": [],
+    "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-barbell-rack",
+    "nameKo": "바벨 랙",
+    "nameEn": "Barbell Rack",
+    "category": "기타",
+    "description": "바벨을 걸어 두는 랙입니다. 스쿼트 랙·파워랙과 함께 쓰입니다.",
+    "howToUse": "1) 바벨에 플레이트를 끼운 뒤 랙에 걸어 둔다. 2) 운동 후 제자리에 둔다.",
+    "targetMuscles": [],
+    "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-weight-bench",
+    "nameKo": "웨이트 벤치",
+    "nameEn": "Weight Bench",
+    "category": "근력-상체",
+    "description": "조절 가능한 각도의 벤치로 인클라인·플랫·디클라인 운동에 씁니다.",
+    "howToUse": "1) 각도를 조절한 뒤 벤치프레스·플라이 등을 한다. 2) 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "shoulders",
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-pec-deck-rear",
+    "nameKo": "리어 펙덱",
+    "nameEn": "Rear Pec Deck",
+    "category": "근력-상체",
+    "description": "두 팔을 뒤로 벌려 등과 어깨 후면을 강화하는 머신입니다.",
+    "howToUse": "1) 시트에 앉아 패드를 뒤로 벌린다. 2) 수축 후 돌아온다. 3) 반복한다.",
+    "targetMuscles": [
+      "shoulders",
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-converging-chest",
+    "nameKo": "컨버징 체스트",
+    "nameEn": "Converging Chest Press",
+    "category": "근력-상체",
+    "description": "손이 안쪽으로 모이도록 설계된 체스트 프레스 머신입니다. 가슴 안쪽 자극에 좋습니다.",
+    "howToUse": "1) 핸들을 잡고 밀어 올린다. 2) 수축을 느끼며 내린다. 3) 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-sled-push",
+    "nameKo": "슬레드 푸시",
+    "nameEn": "Sled Push",
+    "category": "근력-하체",
+    "description": "슬레드를 밀어 하체와 전신 힘을 기르는 동작입니다.",
+    "howToUse": "1) 슬레드에 무게를 올린다. 2) 밀어 앞으로 간다. 3) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "calves"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-yoke",
+    "nameKo": "요크",
+    "nameEn": "Yoke",
+    "category": "근력-하체",
+    "description": "어깨에 얹고 걷는 강력한 하체·코어 기구입니다. 스트롱맨에서 자주 씁니다.",
+    "howToUse": "1) 요크를 어깨에 올린다. 2) 걸어 이동한다. 3) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "back",
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-safety-squat-bar",
+    "nameKo": "세이프티 스쿼트 바",
+    "nameEn": "Safety Squat Bar",
+    "category": "근력-하체",
+    "description": "앞쪽에 핸들이 달린 스쿼트 전용 바입니다. 허리·어깨 부담이 적습니다.",
+    "howToUse": "1) 바를 등에 올리고 핸들을 잡는다. 2) 스쿼트한다. 3) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-log-bar",
+    "nameKo": "로그 바",
+    "nameEn": "Log Bar",
+    "category": "근력-상체",
+    "description": "통 모양의 바로 오버헤드 프레스·클린 등에 씁니다.",
+    "howToUse": "1) 바를 들어 올려 가슴에 받친다. 2) 위로 밀어 올린다. 3) 반복한다.",
+    "targetMuscles": [
+      "shoulders",
+      "triceps",
+      "back"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-wrist-roller",
+    "nameKo": "손목 롤러",
+    "nameEn": "Wrist Roller",
+    "category": "기타",
+    "description": "로프를 감았다 풀며 전완을 강화하는 도구입니다.",
+    "howToUse": "1) 바를 잡고 로프를 감았다 풀었다 반복한다.",
+    "targetMuscles": [],
+    "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-resistance-tube",
+    "nameKo": "레지스턴스 튜브",
+    "nameEn": "Resistance Tube",
+    "category": "근력-상체",
+    "description": "튜브 형태의 저항 도구로 푸시·풀 동작에 씁니다. 휴대가 편합니다.",
+    "howToUse": "1) 튜브를 밟거나 고정하고 당기거나 밀어낸다. 2) 반복한다.",
+    "targetMuscles": [
+      "chest",
+      "back",
+      "shoulders",
+      "biceps",
+      "triceps"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-bosu-squat",
+    "nameKo": "보수 스쿼트",
+    "nameEn": "BOSU Squat",
+    "category": "코어",
+    "description": "보수볼 위에서 스쿼트하며 균형과 코어를 강화하는 동작입니다.",
+    "howToUse": "1) 보수 위에 선다. 2) 스쿼트했다 일어선다. 3) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "abs"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-slide-board",
+    "nameKo": "슬라이드 보드",
+    "nameEn": "Slide Board",
+    "category": "유산소",
+    "description": "미끄럼판 위에서 옆으로 미끄러지며 하체와 심폐를 쓰는 도구입니다.",
+    "howToUse": "1) 슬라이드 위에 서서 양발로 미끄러진다. 2) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "eq-ankle-weight",
+    "nameKo": "발목 웨이트",
+    "nameEn": "Ankle Weight",
+    "category": "기타",
+    "description": "발목에 차고 레그 레이즈·힙 어덕션 등에 저항을 주는 도구입니다.",
+    "howToUse": "1) 발목에 차고 다리를 들어 올리거나 벌린다. 2) 반복한다.",
+    "targetMuscles": [
+      "quadriceps",
+      "glutes",
+      "hamstrings"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop"
+  }
+]

@@ -1,0 +1,1928 @@
+{
+  "program": {
+    "id": "prog-lower-30",
+    "nameKo": "하체 강화 30일",
+    "goal": "하체",
+    "totalDays": 30,
+    "difficulty": "초급",
+    "description": "대퇴사두근, 햄스트링, 엉덩이, 종아리를 골고루 강화하는 30일 프로그램입니다. 레그프레스, 레그컬, 스쿼트 등으로 하체 근력을 키웁니다.",
+    "difficultyLevels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ]
+  },
+  "days": [
+    {
+      "programId": "prog-lower-30",
+      "day": 1,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 2,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-squat",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 3,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 4,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 5,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 6,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-smith-squat",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 7,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 8,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 9,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-squat",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 10,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 11,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 12,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 13,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-smith-squat",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 14,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 15,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 16,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-squat",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 17,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 18,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 19,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 20,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-smith-squat",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 21,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 22,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 23,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-squat",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 24,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 25,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 26,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 27,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-smith-squat",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 28,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 29,
+      "exercises": [
+        {
+          "exerciseId": "ex-leg-press",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-curl-lying",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-leg-extension",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-lower-30",
+      "day": 30,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-squat",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-goblet-squat",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    }
+  ],
+  "daysByDifficulty": {
+    "intermediate": [
+      {
+        "programId": "prog-lower-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "programId": "prog-lower-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-leg-press",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-curl-lying",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-leg-extension",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-lower-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-squat",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-goblet-squat",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      }
+    ]
+  }
+}

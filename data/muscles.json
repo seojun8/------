@@ -1,0 +1,13 @@
+[
+  { "id": "abs", "nameKo": "복근", "nameEn": "Abs", "region": "코어" },
+  { "id": "obliques", "nameKo": "옆구리", "nameEn": "Obliques", "region": "코어" },
+  { "id": "biceps", "nameKo": "이두근", "nameEn": "Biceps", "region": "팔" },
+  { "id": "triceps", "nameKo": "삼두근", "nameEn": "Triceps", "region": "팔" },
+  { "id": "chest", "nameKo": "가슴", "nameEn": "Chest", "region": "상체" },
+  { "id": "back", "nameKo": "등", "nameEn": "Back", "region": "상체" },
+  { "id": "shoulders", "nameKo": "어깨", "nameEn": "Shoulders", "region": "상체" },
+  { "id": "quadriceps", "nameKo": "대퇴사두근", "nameEn": "Quadriceps", "region": "하체" },
+  { "id": "hamstrings", "nameKo": "햄스트링", "nameEn": "Hamstrings", "region": "하체" },
+  { "id": "glutes", "nameKo": "엉덩이", "nameEn": "Glutes", "region": "하체" },
+  { "id": "calves", "nameKo": "종아리", "nameEn": "Calves", "region": "하체" }
+]

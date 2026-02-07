@@ -1,0 +1,1844 @@
+{
+  "program": {
+    "id": "prog-chest-30",
+    "nameKo": "가슴 강화 30일",
+    "goal": "가슴",
+    "totalDays": 30,
+    "difficulty": "초급",
+    "description": "대흉근을 강화하는 30일 프로그램입니다. 체스트프레스, 벤치프레스, 플라이 등으로 가슴 근력을 키웁니다.",
+    "difficultyLevels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ]
+  },
+  "days": [
+    {
+      "programId": "prog-chest-30",
+      "day": 1,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-pec-deck-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 2,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-bench",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 3,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 4,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-pec-deck-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 5,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-bench",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 6,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 7,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 8,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-pec-deck-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 9,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-bench",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 10,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 11,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-pec-deck-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 12,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-bench",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 13,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 14,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 15,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-pec-deck-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 16,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-bench",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 17,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 18,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-pec-deck-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 19,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-bench",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 20,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 21,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 22,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-pec-deck-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 23,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-bench",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 24,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 4,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 25,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-pec-deck-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 26,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-bench",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 27,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 28,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 29,
+      "exercises": [
+        {
+          "exerciseId": "ex-chest-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-pec-deck-fly",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-chest-30",
+      "day": 30,
+      "exercises": [
+        {
+          "exerciseId": "ex-smith-bench",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bench-press",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    }
+  ],
+  "daysByDifficulty": {
+    "intermediate": [
+      {
+        "programId": "prog-chest-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "programId": "prog-chest-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 6,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-chest-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-pec-deck-fly",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-chest-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-smith-bench",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bench-press",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      }
+    ]
+  }
+}

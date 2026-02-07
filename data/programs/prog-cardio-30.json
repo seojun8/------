@@ -1,0 +1,1655 @@
+{
+  "program": {
+    "id": "prog-cardio-30",
+    "nameKo": "유산소 30일",
+    "goal": "유산소",
+    "totalDays": 30,
+    "difficulty": "초급",
+    "description": "심폐 능력과 지구력을 키우는 30일 유산소 프로그램입니다. 런닝, 로잉, 케틀벨 스윙 등으로 꾸준히 합니다.",
+    "difficultyLevels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ]
+  },
+  "days": [
+    {
+      "programId": "prog-cardio-30",
+      "day": 1,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 2,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 3,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 4,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 5,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 420,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 6,
+      "exercises": [
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 7,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 8,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 9,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 10,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 11,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 12,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 420,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 13,
+      "exercises": [
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 14,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 15,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 16,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 17,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 18,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 19,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 420,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 20,
+      "exercises": [
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 21,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 22,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 23,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 24,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 3,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 25,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 720,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 26,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 420,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 27,
+      "exercises": [
+        {
+          "exerciseId": "ex-kb-swing",
+          "sets": 4,
+          "reps": "15",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 28,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 29,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-run",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-cardio-30",
+      "day": 30,
+      "exercises": [
+        {
+          "exerciseId": "ex-rowing",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 600,
+          "restSec": 0
+        },
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 300,
+          "restSec": 0
+        }
+      ]
+    }
+  ],
+  "daysByDifficulty": {
+    "intermediate": [
+      {
+        "programId": "prog-cardio-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 504,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 504,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 504,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 4,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 864,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 504,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "17",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 360,
+            "restSec": 0
+          }
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "programId": "prog-cardio-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 630,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 630,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 630,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 5,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 1080,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 630,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-kb-swing",
+            "sets": 6,
+            "reps": "19",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-run",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-cardio-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-rowing",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 900,
+            "restSec": 0
+          },
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 450,
+            "restSec": 0
+          }
+        ]
+      }
+    ]
+  }
+}

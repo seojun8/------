@@ -1,0 +1,186 @@
+[
+  {
+    "id": "ex-treadmill-run",
+    "nameKo": "런닝머신 달리기",
+    "equipmentId": "eq-treadmill",
+    "targetMuscles": ["quadriceps", "hamstrings", "glutes", "calves"],
+    "description": "런닝머신에서 일정 속도로 달리며 유산소 능력과 하체 지구력을 기릅니다. 속도와 경사를 조절해 강도를 맞출 수 있습니다.",
+    "tips": "시작 전 5분 정도 걷기로 워밍업한 뒤 속도를 올리세요. 종료 5분 전부터 속도를 서서히 낮춰 쿨다운하세요."
+  },
+  {
+    "id": "ex-treadmill-walk",
+    "nameKo": "런닝머신 걷기",
+    "equipmentId": "eq-treadmill",
+    "targetMuscles": ["quadriceps", "hamstrings", "glutes", "calves"],
+    "description": "런닝머신에서 빠르게 걷거나 경사 걷기를 합니다. 초보자나 회복일에도 부담 없이 할 수 있는 유산소입니다.",
+    "tips": "경사 5~10%로 올리면 같은 속도에서도 심박수와 소모 칼로리가 늘어납니다."
+  },
+  {
+    "id": "ex-leg-press",
+    "nameKo": "레그프레스",
+    "equipmentId": "eq-leg-press",
+    "targetMuscles": ["quadriceps", "hamstrings", "glutes", "calves"],
+    "description": "앉은 자세에서 발판을 밀어 대퇴사두근·햄스트링·엉덩이를 강화합니다. 발 위치를 높이면 햄스트링·엉덩이, 낮추면 대퇴사두근 자극이 늘어납니다.",
+    "tips": "무릎이 발끝을 너무 넘어가지 않도록 하고, 다리를 완전히 펴서 무릎을 꺾지 마세요."
+  },
+  {
+    "id": "ex-leg-curl-lying",
+    "nameKo": "라이잉 레그컬",
+    "equipmentId": "eq-leg-curl",
+    "targetMuscles": ["hamstrings", "calves"],
+    "description": "엎드린 자세에서 무릎을 굽혀 롤러를 엉덩이 쪽으로 당기는 동작입니다. 햄스트링 후면을 집중 자극합니다.",
+    "tips": "엉덩이를 들어 올리지 말고 허리를 평평히 유지한 채로만 무릎을 굽히세요."
+  },
+  {
+    "id": "ex-lat-pulldown-wide",
+    "nameKo": "와이드그립 랫풀다운",
+    "equipmentId": "eq-lat-pulldown",
+    "targetMuscles": ["back", "biceps", "shoulders"],
+    "description": "손을 어깨보다 넓게 잡고 바를 가슴 위·턱 쪽으로 당깁니다. 광배근 너비와 등 전체를 발달시키는 기본 동작입니다.",
+    "tips": "당길 때 가슴을 펴고 어깨를 뒤로 당기면 등 수축이 잘 느껴집니다. 몸을 과하게 뒤로 젖히지 마세요."
+  },
+  {
+    "id": "ex-lat-pulldown-close",
+    "nameKo": "클로즈그립 랫풀다운",
+    "equipmentId": "eq-lat-pulldown",
+    "targetMuscles": ["back", "biceps"],
+    "description": "V바나 좁은 그립으로 바를 당겨 등 안쪽과 이두근 자극을 높입니다. 그립이 좁을수록 이두 참여가 늘어납니다.",
+    "tips": "손바닥이 서로 마주 보도록 잡으면 이두근이 더 잘 붙습니다."
+  },
+  {
+    "id": "ex-chest-press",
+    "nameKo": "체스트프레스",
+    "equipmentId": "eq-chest-press",
+    "targetMuscles": ["chest", "triceps", "shoulders"],
+    "description": "머신에 앉아 핸들을 앞으로 밀어 가슴과 어깨 앞쪽, 삼두를 강화합니다. 벤치프레스와 유사한 궤적으로 동작합니다.",
+    "tips": "어깨가 말리지 않게 등과 어깨를 시트에 붙인 채로 밀어내세요."
+  },
+  {
+    "id": "ex-smith-squat",
+    "nameKo": "스미스 스쿼트",
+    "equipmentId": "eq-smith-machine",
+    "targetMuscles": ["quadriceps", "glutes", "hamstrings"],
+    "description": "스미스머신 바를 어깨 뒤에 올리고 스쿼트를 합니다. 바가 고정 궤적으로 움직여 균형 부담이 적습니다.",
+    "tips": "발을 살짝 앞으로 내어 놓으면 무릎이 바 바로 아래에 오기 쉽고 동작이 편합니다."
+  },
+  {
+    "id": "ex-smith-bench",
+    "nameKo": "스미스 벤치프레스",
+    "equipmentId": "eq-smith-machine",
+    "targetMuscles": ["chest", "triceps", "shoulders"],
+    "description": "벤치에 눕고 스미스 바를 가슴 쪽으로 내렸다가 밀어 올립니다. 가슴과 삼두를 강화하는 대표 푸시 동작입니다.",
+    "tips": "바가 가슴 중앙~젖꼭지 선에서 닿도록 내리고, 팔꿈치는 45도 정도 벌리세요."
+  },
+  {
+    "id": "ex-cable-fly",
+    "nameKo": "케이블 플라이",
+    "equipmentId": "eq-cable-machine",
+    "targetMuscles": ["chest", "shoulders"],
+    "description": "케이블을 위나 가슴 높이에 고정하고 두 팔을 앞으로 모아 가슴 안쪽을 수축합니다. 가슴 스트레치와 수축이 뚜렷합니다.",
+    "tips": "팔꿈치는 살짝만 굽히고, 가슴으로 모으는 느낌으로 동작하세요."
+  },
+  {
+    "id": "ex-cable-row",
+    "nameKo": "케이블 로우",
+    "equipmentId": "eq-cable-machine",
+    "targetMuscles": ["back", "biceps"],
+    "description": "로우 핸들을 배 쪽으로 당겨 등 중앙과 이두근을 강화합니다. 케이블 높이와 그립을 바꿔 자극 부위를 조절할 수 있습니다.",
+    "tips": "당길 때 견갑골을 뒤로 모으고, 허리가 굽지 않게 가슴을 펴세요."
+  },
+  {
+    "id": "ex-cable-tricep-pushdown",
+    "nameKo": "케이블 트라이셉스 푸시다운",
+    "equipmentId": "eq-cable-machine",
+    "targetMuscles": ["triceps"],
+    "description": "케이블을 위에 고정하고 로프나 바를 아래로 밀어 삼두근을 집중 자극합니다. 팔 뒤쪽 근육을 키우는 대표 동작입니다.",
+    "tips": "팔꿈치는 몸 옆에 고정하고, 손목만으로 밀어내지 말고 삼두로 밀어내세요."
+  },
+  {
+    "id": "ex-cable-bicep-curl",
+    "nameKo": "케이블 바이셉 컬",
+    "equipmentId": "eq-cable-machine",
+    "targetMuscles": ["biceps"],
+    "description": "케이블을 아래에 고정하고 컬 바나 D자 핸들을 들어 올려 이두근을 자극합니다. 전 구간에서 일정한 저항이 유지됩니다.",
+    "tips": "팔꿈치를 몸 옆에 고정하고, 이두 수축을 느끼며 들어 올리세요."
+  },
+  {
+    "id": "ex-rowing",
+    "nameKo": "로잉",
+    "equipmentId": "eq-rowing-machine",
+    "targetMuscles": ["back", "quadriceps", "hamstrings", "glutes", "biceps", "shoulders"],
+    "description": "로잉머신에서 노 젓는 동작을 반복하며 전신 유산소와 등·다리 근지구력을 기릅니다.",
+    "tips": "동작은 다리→몸통→팔 순으로 밀고, 되돌릴 때는 팔→몸통→다리 순으로 하면 효율이 좋습니다."
+  },
+  {
+    "id": "ex-db-bench-press",
+    "nameKo": "덤벨 벤치프레스",
+    "equipmentId": "eq-dumbbell",
+    "targetMuscles": ["chest", "triceps", "shoulders"],
+    "description": "벤치에 눕고 덤벨을 가슴 옆에서 위로 밀어 올립니다. 가슴과 삼두, 어깨 앞쪽을 강화하며 좌우 균형을 기를 수 있습니다.",
+    "tips": "내릴 때 팔꿈치가 몸과 45도 정도가 되게 하면 가슴 자극이 좋습니다."
+  },
+  {
+    "id": "ex-db-row",
+    "nameKo": "덤벨 로우",
+    "equipmentId": "eq-dumbbell",
+    "targetMuscles": ["back", "biceps"],
+    "description": "한 손과 한 무릎을 벤치에 대고 반대 손의 덤벨을 배 쪽으로 당깁니다. 등 한쪽씩 집중 자극할 수 있습니다.",
+    "tips": "당길 때 팔꿈치가 몸 옆을 스쳐 올라가도록 하면 등에 잘 붙습니다."
+  },
+  {
+    "id": "ex-db-bicep-curl",
+    "nameKo": "덤벨 바이셉 컬",
+    "equipmentId": "eq-dumbbell",
+    "targetMuscles": ["biceps"],
+    "description": "서서 또는 앉아서 덤벨을 어깨 쪽으로 들어 올려 이두근을 강화합니다. 한 손씩 하거나 양손 동시에 할 수 있습니다.",
+    "tips": "몸을 흔들지 말고, 팔꿈치를 고정한 채로만 들어 올리세요."
+  },
+  {
+    "id": "ex-db-goblet-squat",
+    "nameKo": "덤벨 고블릿 스쿼트",
+    "equipmentId": "eq-dumbbell",
+    "targetMuscles": ["quadriceps", "glutes", "abs"],
+    "description": "덤벨을 가슴 앞에 들고 스쿼트를 합니다. 하체와 코어를 함께 쓰며 자세 유지에 좋습니다.",
+    "tips": "덤벨을 세로로 잡고 가슴에 붙이면 균형이 잘 잡힙니다. 무릎이 발끝 방향을 보게 하세요."
+  },
+  {
+    "id": "ex-kb-swing",
+    "nameKo": "케틀벨 스윙",
+    "equipmentId": "eq-kettlebell",
+    "targetMuscles": ["glutes", "hamstrings", "back", "shoulders", "abs"],
+    "description": "두 손으로 케틀벨을 잡고 허리·엉덩이로 흔들어 가슴 높이까지 올렸다 내리는 동작입니다. 전신 힘과 순발력, 유산소에 도움이 됩니다.",
+    "tips": "팔로 들어 올리지 말고, 엉덩이로 밀어 올리는 느낌으로 하세요."
+  },
+  {
+    "id": "ex-kb-goblet-squat",
+    "nameKo": "케틀벨 고블릿 스쿼트",
+    "equipmentId": "eq-kettlebell",
+    "targetMuscles": ["quadriceps", "glutes", "abs"],
+    "description": "케틀벨을 가슴 앞에 들고 스쿼트를 합니다. 덤벨보다 그립이 안정적이라 초보자에게도 적합합니다.",
+    "tips": "손잡이 양쪽을 잡고 가슴에 붙인 채로 앉았다 일어나세요."
+  },
+  {
+    "id": "ex-leg-extension",
+    "nameKo": "레그익스텐션",
+    "equipmentId": "eq-leg-extension",
+    "targetMuscles": ["quadriceps"],
+    "description": "앉은 자세에서 무릎을 펴서 대퇴사두근(앞허벅지)을 집중 강화합니다. 레그컬과 함께 하체 앞·뒤 균형을 맞출 때 씁니다.",
+    "tips": "올린 끝에서 1초 수축하고, 내릴 때 무릎을 완전히 풀지 말고 긴장을 유지하세요."
+  },
+  {
+    "id": "ex-pec-deck-fly",
+    "nameKo": "펙덱 플라이",
+    "equipmentId": "eq-pec-deck",
+    "targetMuscles": ["chest", "shoulders"],
+    "description": "앉은 자세에서 두 팔을 앞으로 모아 가슴 안쪽을 수축합니다. 가슴 라인을 만드는 데 도움이 됩니다.",
+    "tips": "무게보다 가슴이 벌어졌다 모아지는 느낌에 집중하세요."
+  },
+  {
+    "id": "ex-cable-crunch",
+    "nameKo": "케이블 크런치",
+    "equipmentId": "eq-cable-machine",
+    "targetMuscles": ["abs", "obliques"],
+    "description": "케이블을 위에 고정하고 로프를 잡은 뒤 상체를 구부려 복근을 수축합니다. 복부에 부하를 주기 좋은 코어 운동입니다.",
+    "tips": "허리가 아닌 복부로 접는 느낌으로 당기고, 상체만 움직이세요."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": "prog-belly-30", "nameKo": "뱃살 빼기 30일", "goal": "뱃살빼기" },
+  { "id": "prog-lower-30", "nameKo": "하체 강화 30일", "goal": "하체" },
+  { "id": "prog-back-30", "nameKo": "등 강화 30일", "goal": "등" },
+  { "id": "prog-chest-30", "nameKo": "가슴 강화 30일", "goal": "가슴" },
+  { "id": "prog-shoulder-30", "nameKo": "어깨 강화 30일", "goal": "어깨" },
+  { "id": "prog-bicep-30", "nameKo": "이두근 강화 30일", "goal": "이두근" },
+  { "id": "prog-tricep-30", "nameKo": "삼두근 강화 30일", "goal": "삼두근" },
+  { "id": "prog-arms-30", "nameKo": "팔뚝 강화 30일", "goal": "팔뚝" },
+  { "id": "prog-cardio-30", "nameKo": "유산소 30일", "goal": "유산소" },
+  { "id": "prog-fullbody-30", "nameKo": "전신 근력 30일", "goal": "전신" }
+]

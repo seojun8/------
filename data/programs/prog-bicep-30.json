@@ -1,0 +1,1844 @@
+{
+  "program": {
+    "id": "prog-bicep-30",
+    "nameKo": "이두근 강화 30일",
+    "goal": "이두근",
+    "totalDays": 30,
+    "difficulty": "초급",
+    "description": "이두근을 집중 강화하는 30일 프로그램입니다. 컬과 풀 동작으로 팔 앞쪽 근육을 키웁니다.",
+    "difficultyLevels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ]
+  },
+  "days": [
+    {
+      "programId": "prog-bicep-30",
+      "day": 1,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 2,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 3,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 4,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 5,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 6,
+      "exercises": [
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 7,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 8,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 9,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 10,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 11,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 12,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 13,
+      "exercises": [
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 14,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 15,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 16,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 17,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 18,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 19,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 20,
+      "exercises": [
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 21,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 22,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 23,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 24,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 25,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 26,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 27,
+      "exercises": [
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 28,
+      "exercises": [
+        {
+          "exerciseId": "ex-treadmill-walk",
+          "sets": 1,
+          "reps": "-",
+          "durationSec": 480,
+          "restSec": 0
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 29,
+      "exercises": [
+        {
+          "exerciseId": "ex-cable-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 3,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-lat-pulldown-close",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    },
+    {
+      "programId": "prog-bicep-30",
+      "day": 30,
+      "exercises": [
+        {
+          "exerciseId": "ex-db-bicep-curl",
+          "sets": 4,
+          "reps": "12",
+          "durationSec": 0,
+          "restSec": 60
+        },
+        {
+          "exerciseId": "ex-cable-row",
+          "sets": 3,
+          "reps": "10",
+          "durationSec": 0,
+          "restSec": 60
+        }
+      ]
+    }
+  ],
+  "daysByDifficulty": {
+    "intermediate": [
+      {
+        "programId": "prog-bicep-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 2,
+            "reps": "-",
+            "durationSec": 576,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 4,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 54
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 4,
+            "reps": "12",
+            "durationSec": 0,
+            "restSec": 54
+          }
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "programId": "prog-bicep-30",
+        "day": 1,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 2,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 3,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 4,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 5,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 6,
+        "exercises": [
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 7,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 8,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 9,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 10,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 11,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 12,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 13,
+        "exercises": [
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 14,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 15,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 16,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 17,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 18,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 19,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 20,
+        "exercises": [
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 21,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 22,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 23,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 24,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 25,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 26,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 27,
+        "exercises": [
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 28,
+        "exercises": [
+          {
+            "exerciseId": "ex-treadmill-walk",
+            "sets": 3,
+            "reps": "-",
+            "durationSec": 720,
+            "restSec": 0
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 29,
+        "exercises": [
+          {
+            "exerciseId": "ex-cable-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 5,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-lat-pulldown-close",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      },
+      {
+        "programId": "prog-bicep-30",
+        "day": 30,
+        "exercises": [
+          {
+            "exerciseId": "ex-db-bicep-curl",
+            "sets": 6,
+            "reps": "16",
+            "durationSec": 0,
+            "restSec": 48
+          },
+          {
+            "exerciseId": "ex-cable-row",
+            "sets": 5,
+            "reps": "14",
+            "durationSec": 0,
+            "restSec": 48
+          }
+        ]
+      }
+    ]
+  }
+}
