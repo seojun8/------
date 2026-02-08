@@ -441,7 +441,8 @@ function renderLogSection() {
   document.getElementById('form-log').addEventListener('submit', (e) => {
     e.preventDefault();
     const form = e.target;
-    const completed = form.log-completed.checked;
+    const completedCheck = form.querySelector('#log-completed');
+    const completed = completedCheck ? completedCheck.checked : false;
     const programId = form.programId.value;
     const day = Number(form.day.value);
     const date = form.date.value;
